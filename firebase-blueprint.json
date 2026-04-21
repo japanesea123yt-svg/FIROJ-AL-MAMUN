@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User profile tracking word usage and account status",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "displayName": { "type": "string" },
+        "email": { "type": "string" },
+        "freeWordsUsed": { "type": "integer" },
+        "totalWordsGenerated": { "type": "integer" },
+        "isAdmin": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "email", "freeWordsUsed", "totalWordsGenerated"]
+    },
+    "VoiceGeneration": {
+      "title": "Usage Log",
+      "description": "Record of each generated voice snippet",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "text": { "type": "string" },
+        "wordCount": { "type": "integer" },
+        "language": { "type": "string" },
+        "voice": { "type": "string" },
+        "emotion": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "text", "wordCount", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Main user documents"
+    },
+    "/users/{userId}/usage/{logId}": {
+      "schema": "VoiceGeneration",
+      "description": "Subcollection for usage tracking"
+    }
+  }
+}

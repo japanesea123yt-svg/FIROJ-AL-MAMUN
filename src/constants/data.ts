@@ -1,0 +1,68 @@
+export const LANGUAGES = [
+  { code: 'en-US', name: 'English (United States)' },
+  { code: 'hi-IN', name: 'Hindi (India)' },
+  { code: 'bn-BD', name: 'Bangla (Bangladesh)' },
+  { code: 'bn-IN', name: 'Bangla (India)' },
+  { code: 'es-ES', name: 'Spanish (Spain)' },
+  { code: 'fr-FR', name: 'French (France)' },
+  { code: 'ar-XA', name: 'Arabic' },
+  { code: 'de-DE', name: 'German' },
+  { code: 'it-IT', name: 'Italian' },
+  { code: 'ja-JP', name: 'Japanese' },
+  { code: 'ko-KR', name: 'Korean' },
+  { code: 'pt-BR', name: 'Portuguese (Brazil)' },
+  { code: 'ru-RU', name: 'Russian' },
+  { code: 'tr-TR', name: 'Turkish' },
+  { code: 'vi-VN', name: 'Vietnamese' },
+  // ... more can be added, but listing key ones requested
+];
+
+export const VOICES = [
+  // Female Voices (15)
+  { id: 'Kore', name: 'Aria (Female Professional)', gender: 'Female', pitch: 'normal' },
+  { id: 'Puck', name: 'Bella (Female Playful)', gender: 'Female', pitch: 'normal' },
+  { id: 'Kore', name: 'Clara (Female High-Pitch)', gender: 'Female', pitch: 'high' },
+  { id: 'Puck', name: 'Daisy (Female Sweet)', gender: 'Female', pitch: 'soft' },
+  { id: 'Kore', name: 'Elena (Female Deep)', gender: 'Female', pitch: 'deep' },
+  { id: 'Puck', name: 'Fiona (Female Energetic)', gender: 'Female', pitch: 'fast' },
+  { id: 'Kore', name: 'Grace (Female Slow)', gender: 'Female', pitch: 'slow' },
+  { id: 'Puck', name: 'Hazel (Female Mature)', gender: 'Female', pitch: 'mature' },
+  { id: 'Kore', name: 'Iris (Female Airy)', gender: 'Female', pitch: 'whisper' },
+  { id: 'Puck', name: 'Jade (Female Sharp)', gender: 'Female', pitch: 'sharp' },
+  { id: 'Kore', name: 'Kira (Female Calm)', gender: 'Female', pitch: 'calm' },
+  { id: 'Puck', name: 'Lila (Female Funky)', gender: 'Female', pitch: 'dynamic' },
+  { id: 'Kore', name: 'Maya (Female Warm)', gender: 'Female', pitch: 'warm' },
+  { id: 'Puck', name: 'Nora (Female Sassy)', gender: 'Female', pitch: 'sassy' },
+  { id: 'Kore', name: 'Olive (Female Formal)', gender: 'Female', pitch: 'formal' },
+
+  // Male Voices (15)
+  { id: 'Zephyr', name: 'Arthur (Male Professional)', gender: 'Male', pitch: 'normal' },
+  { id: 'Charon', name: 'Ben (Male Deep)', gender: 'Male', pitch: 'normal' },
+  { id: 'Fenrir', name: 'Caleb (Male Rugged)', gender: 'Male', pitch: 'normal' },
+  { id: 'Zephyr', name: 'David (Male High-Pitch)', gender: 'Male', pitch: 'high' },
+  { id: 'Charon', name: 'Ethan (Male Echoey)', gender: 'Male', pitch: 'echo' },
+  { id: 'Fenrir', name: 'Felix (Male Fast)', gender: 'Male', pitch: 'fast' },
+  { id: 'Zephyr', name: 'Gavin (Male Slow)', gender: 'Male', pitch: 'slow' },
+  { id: 'Charon', name: 'Henry (Male Bass)', gender: 'Male', pitch: 'bass' },
+  { id: 'Fenrir', name: 'Ian (Male Natural)', gender: 'Male', pitch: 'smooth' },
+  { id: 'Zephyr', name: 'Jack (Male Energetic)', gender: 'Male', pitch: 'excited' },
+  { id: 'Charon', name: 'Kevin (Male Muffled)', gender: 'Male', pitch: 'muffled' },
+  { id: 'Fenrir', name: 'Leo (Male Brave)', gender: 'Male', pitch: 'bold' },
+  { id: 'Zephyr', name: 'Max (Male Young)', gender: 'Male', pitch: 'youthful' },
+  { id: 'Charon', name: 'Noah (Male Steady)', gender: 'Male', pitch: 'steady' },
+  { id: 'Fenrir', name: 'Oscar (Male Gruff)', gender: 'Male', pitch: 'gruff' },
+];
+
+export const EMOTIONS = [
+  { id: 'normal', label: 'Normal', prefix: '' },
+  { id: 'happy', label: 'Happy', prefix: 'Say cheerfully: ' },
+  { id: 'sad', label: 'Sad', prefix: 'Say sadly: ' },
+  { id: 'angry', label: 'Angry', prefix: 'Say angrily: ' },
+  { id: 'annoyed', label: 'Annoyed', prefix: 'Say with an annoyed tone: ' },
+  { id: 'crying', label: 'Crying', prefix: 'Say while crying: ' },
+  { id: 'whisper', label: 'Whisper', prefix: 'Whisper this: ' },
+  { id: 'excited', label: 'Excited', prefix: 'Say with great excitement: ' },
+  { id: 'drunk', label: 'Drunk', prefix: 'Say with a slightly slurred, drunk tone: ' },
+  { id: 'storytelling', label: 'Storytelling', prefix: 'Narrate this like a storyteller: ' },
+  { id: 'professional', label: 'Professional / News', prefix: 'Speak like a professional news anchor: ' },
+];
